@@ -18,6 +18,25 @@
 
             #endregion
 
+            #region Q2 : Shallow vs Deep Copy
+
+            // a)
+            Console.WriteLine("A Shallow Copy copies the object, but reference-type members still point to the same objects.");
+
+            // b)
+            Console.WriteLine("A Deep Copy creates a new object and also copies its referenced objects.");
+
+            // c)
+            Console.WriteLine("Reference-type members point to the same objects.");
+
+            // d)
+            Console.WriteLine("Reference-type members point to new separate objects.");
+
+            // e)
+            Console.WriteLine("When you need to modify the copied object without affecting the original object.");
+
+            #endregion
+
            
         }
     }
