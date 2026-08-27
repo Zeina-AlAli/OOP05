@@ -37,6 +37,21 @@
 
             #endregion
 
+            #region Q3 : Static Members
+
+            // a)
+            Console.WriteLine("static field belongs to the class and is shared by all objects. An instance field belongs to each object separately.");
+
+            // b)
+            Console.WriteLine("static method belongs to the class. It cannot directly access instance members.\r\n");
+
+            // c)
+            Console.WriteLine("A static constructor initializes static members. It runs automatically once, before the class is first used.");
+
+            // d)
+            Console.WriteLine("static class contains only static members. You cannot create an object from a static class.\r\n");
+            #endregion
+
            
         }
     }
