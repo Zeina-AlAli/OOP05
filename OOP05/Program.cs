@@ -52,6 +52,21 @@
             Console.WriteLine("static class contains only static members. You cannot create an object from a static class.\r\n");
             #endregion
 
+            #region Q4 : Extension Method
+            // a) 
+            Console.WriteLine(" An extension method adds a new method to an existing type without changing its original code.");
+
+            // b)
+            Console.WriteLine("The first parameter must use the this keyword.");
+
+            // c)
+            Console.WriteLine("It must be declared inside a static class.");
+
+            // d)
+            Console.WriteLine("No, it cant directly access private members.");
+
+            #endregion
+
            
         }
     }
