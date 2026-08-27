@@ -67,7 +67,21 @@
 
             #endregion
 
-           
+            #region Q5 : Partial Classes & Methods
+
+            // a) 
+            Console.WriteLine("partial class allows one class to be divided into multiple files");
+
+            // b)
+            Console.WriteLine("To organize large code and make it easier to manage.");
+
+            // c)
+            Console.WriteLine(" partial method is a method whose declaration and implementation can be written in different parts of a partial class.");
+
+            // d)
+            Console.WriteLine("If it has no implementation, it is removed by the compiler, for partial methods that allow no implementation.");
+
+            #endregion
         }
     }
 }
